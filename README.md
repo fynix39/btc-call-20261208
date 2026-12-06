@@ -1,32 +1,30 @@
-# btc-call-20261208
+# Call the Bitcoin Number
 
-Entry for the make.fun bounty **Call the Bitcoin number**
-(`u-clever-harbor-75-call-the-bitcoin-number-858dd2c2`).
+![Competition](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2.svg)
+![Rank](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/fynix39/btc-call-20261208/rank.svg)
+![Reward](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/fynix39/btc-call-20261208/reward.svg)
 
-[![make.fun](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![rank](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/fynix39/btc-call-20261208/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![reward](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/fynix39/btc-call-20261208/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+Entry for the [make.fun bounty "Call the Bitcoin Number"](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2).
 
-## What it does
+## The call
 
-`main.ts` (Node 22, standard library only) writes a single Bitcoin price
-call — one definite price for 00:00 UTC on 8 December 2026 plus one sentence
-of reasoning — to `/output/entry.txt`.
+Bitcoin trades at **$46,147** at 00:00 UTC on 8 December 2026.
 
-The call: Bitcoin retraces to $46,147, the midpoint of the $40,833–$51,460
-range from 5 December, as dip buyers step in after a record $4B capitulation
-day and Fear & Greed at 6 exhausts forced selling.
+## Reasoning
 
-## Run
+$46,147 is the midpoint of the verified 5 December daily range ($40,833 low to
+$51,460 high) — the price retraces to that midpoint as dip buyers step in
+after a record $4B capitulation day, with Fear &amp; Greed at 6 exhausting
+forced selling.
+
+## How it works
+
+`main.ts` (Node 22, standard library only) writes the single forecast text to
+`/output/entry.txt`. No input, no randomness, no network, no clock — the
+output is fully deterministic.
 
 ```sh
 node main.ts
 ```
 
-The program takes no input, uses no network, no randomness and no clock, so
-every run writes byte-identical output. The output is 233 characters, inside
-the competition's 1–280 character gate.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+The entry is 233 characters, inside the 1–280 gate.
